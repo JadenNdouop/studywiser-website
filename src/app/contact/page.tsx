@@ -73,12 +73,22 @@ export default function ContactPage() {
                 <TextInput name="lastName" required placeholder="Last name" />
               </Field>
             </div>
-            <Field label="Email" required>
-              <TextInput name="email" type="email" required placeholder="you@email.com" />
-            </Field>
+            <div className="grid gap-5 sm:grid-cols-2">
+              <Field label="Email" required>
+                <TextInput name="email" type="email" required placeholder="you@email.com" />
+              </Field>
+              <Field label="Phone">
+                <TextInput name="phone" type="tel" placeholder="(555) 555-5555" />
+              </Field>
+            </div>
             <Field label="Message" required>
               <TextArea name="message" required rows={6} placeholder="How can we help?" />
             </Field>
+            <p className="text-sm text-sw-on-surface-variant">
+              If you include a phone number, you agree to receive text messages from StudyWiser about
+              your message. Message frequency varies. Message and data rates may apply. Reply STOP to
+              opt out or HELP for help.
+            </p>
             <SubmitButton className="mt-2">Send</SubmitButton>
           </SubmittableForm>
         </Card>

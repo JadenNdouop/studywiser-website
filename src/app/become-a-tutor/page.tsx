@@ -134,6 +134,12 @@ export default function BecomeATutorPage() {
             after you submit this form.
           </p>
 
+          <p className="text-sm text-sw-on-surface-variant">
+            By submitting this form, you agree to receive text messages from StudyWiser at the phone
+            number provided about your application and interviews. Message frequency varies.
+            Message and data rates may apply. Reply STOP to opt out or HELP for help.
+          </p>
+
           <SubmitButton className="mt-2">Submit</SubmitButton>
         </SubmittableForm>
       </Card>

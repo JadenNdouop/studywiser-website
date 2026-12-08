@@ -139,6 +139,12 @@ export default function FindATutorPage() {
             <TextArea name="accommodations" rows={3} />
           </Field>
 
+          <p className="text-sm text-sw-on-surface-variant">
+            By submitting this form, you agree to receive text messages from StudyWiser at the phone
+            numbers provided about your registration and tutoring sessions. Message frequency varies.
+            Message and data rates may apply. Reply STOP to opt out or HELP for help.
+          </p>
+
           <SubmitButton className="mt-2">Submit</SubmitButton>
         </SubmittableForm>
       </Card>
