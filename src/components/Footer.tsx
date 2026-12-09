@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "./ui";
 import { TextInput } from "./form";
@@ -50,9 +51,7 @@ export function Footer() {
         <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
           <div className="max-w-xs">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-sw-lavender">
-                <span className="text-sm font-bold text-sw-primary">SW</span>
-              </span>
+              <Image src="/logo.png" alt="" width={40} height={40} className="h-10 w-10 rounded-full" />
               <span className="text-xl font-bold text-sw-primary">StudyWiser</span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-sw-on-surface-variant">
